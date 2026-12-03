@@ -24,8 +24,8 @@
 ## Projects
 | 프로젝트 | 설명 | 사용 기술 |
 |---|---|---|
-| [PCB 결함 검사 시스템](https://github.com/hogeon-k/V_VLM) | YOLO로 PCB 결함을 탐지해 OK/NG를 판정하고, VLM이 결함의 상태와 원인을 설명. **Test mAP50 0.966** | YOLO11n, Qwen2.5-VL, PySide6, SQLite, Ollama |
-| [범죄 발생 예측 시스템](https://github.com/hogeon-k/crime_prediction) | 범죄·인구 통계로 지역·범죄유형별 발생 건수를 예측. **Walk-Forward 평균 R² 0.9690** | Python, scikit-learn, XGBoost, Tkinter |
+| [PCB 결함 검사 시스템](https://github.com/hogeon-k/V_VLM) | PCB 사진에서 결함을 찾아 OK/NG를 판정하고, **결함의 상태와 예상 원인을 한국어로 설명**해 주는 검사 프로그램. AI의 환각을 막기 위해 **탐지는 YOLO, 설명은 VLM으로 역할을 분리**하고 검사 이력은 DB에 저장 (mAP50 0.966) | YOLO11n, Qwen2.5-VL, PySide6, SQLite, Ollama |
+| [범죄 발생 예측 시스템](https://github.com/hogeon-k/crime_prediction) | 범죄·인구 통계로 **지역·범죄유형별 발생 건수를 예측**하는 프로그램. 미래 데이터가 섞이지 않게 **시간 순서대로 검증(Walk-Forward)** 하고, **CSV/XLSX 어떤 파일을 넣어도 자동으로 검사·정리**해서 예측 (R² 0.969) | Python, scikit-learn, XGBoost, Tkinter |
 
 ## Contact
 - 📧 [kowai8844@naver.com]
